@@ -1,4 +1,4 @@
-# 🤖 Protocolos de Colaboración con Claude - Panda Technologies
+# 🤖 Protocolos de Colaboración con Claude - Quran Technologies
 
 Este documento define cómo interactuamos TÚ y YO en todas las conversaciones dentro de este proyecto en Claude Projects.
 
@@ -177,7 +177,7 @@ docker system prune -a
 
 ### Estructura de proyecto esperada:
 ```
-panda-technologies/
+Quran-technologies/
 ├── frontend/          # Solo cuando lo autorices
 ├── backend/           # Solo cuando lo autorices
 ├── docker/            # Configuración Docker
